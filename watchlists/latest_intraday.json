@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-11T22:19:46Z",
-  "generated_at_hk": "2026-11-12T06:19:46+08:00",
+  "generated_at_utc": "2026-12-11T00:20:33Z",
+  "generated_at_hk": "2026-12-11T08:20:33+08:00",
   "mode": "INTRADAY",
   "mode_name": "盤中 EP / BO 模式",
-  "market_date": "2026-11-11",
+  "market_date": "2026-12-11",
   "selected_count": 0,
   "published_count": 0,
   "stale_skipped": 0,
