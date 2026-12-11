@@ -4,15 +4,15 @@ on:
   schedule:
     # 盤中 EP / BO 掃描：香港時間 21:45、22:15、22:45、23:15、23:45
     # 美股夏令時間適用；冬令時間要整體延後 1 小時
-    - cron: '45 13 * * 1-5'
-    - cron: '15 14 * * 1-5'
     - cron: '45 14 * * 1-5'
     - cron: '15 15 * * 1-5'
     - cron: '45 15 * * 1-5'
+    - cron: '15 16 * * 1-5'
+    - cron: '45 16 * * 1-5'
 
     # 盤後 setup 掃描：香港時間 Tue-Sat 05:37、06:12
-    - cron: '37 21 * * 1-5'
-    - cron: '12 22 * * 1-5'
+    - cron: '37 22 * * 1-5'
+    - cron: '12 23 * * 1-5'
 
   workflow_dispatch:
     inputs:
@@ -86,7 +86,7 @@ jobs:
 
           # 盤中允許窗口：香港 21:35–00:30
           # 跨午夜，所以要用 OR
-          INTRADAY_START = 21 * 60 + 35
+          INTRADAY_START = 22 * 60 + 35
           INTRADAY_END_AFTER_MIDNIGHT = 0 * 60 + 30
 
           # 盤後 setup：香港 05:20 之後都可以跑
@@ -97,15 +97,15 @@ jobs:
           manual_mode = os.getenv("MANUAL_MODE", "auto").strip().lower()
 
           intraday_schedules = {
-              "45 13 * * 1-5",
-              "15 14 * * 1-5",
               "45 14 * * 1-5",
               "15 15 * * 1-5",
               "45 15 * * 1-5",
+              "15 16 * * 1-5",
+              "45 16 * * 1-5",
           }
           eod_schedules = {
-              "37 21 * * 1-5",
-              "12 22 * * 1-5",
+              "37 22 * * 1-5",
+              "12 23 * * 1-5",
           }
 
           # Scheduled jobs can start hours late. Select the mode from the
@@ -134,7 +134,7 @@ jobs:
 
           # 美股夏令時間 EDT：UTC 13:30 開市，UTC 20:00 收市
           # 冬令時間要改成 UTC 14:30 / 21:00，cron 亦要延後 1 小時
-          MARKET_OPEN_UTC_HOUR = 13
+          MARKET_OPEN_UTC_HOUR = 14
           MARKET_OPEN_UTC_MINUTE = 30
           MARKET_SESSION_MINUTES = 390
 
