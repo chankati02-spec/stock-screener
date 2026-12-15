@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-15T01:06:53Z",
-  "generated_at_hk": "2026-12-15T09:06:53+08:00",
-  "mode": "EOD",
-  "mode_name": "盤後 Setup 模式",
+  "generated_at_utc": "2026-12-15T11:43:18Z",
+  "generated_at_hk": "2026-12-15T19:43:18+08:00",
+  "mode": "INTRADAY",
+  "mode_name": "盤中 EP / BO 模式",
   "market_date": "2026-12-15",
   "selected_count": 0,
   "published_count": 0,
-  "stale_skipped": 400,
-  "other_skipped": 20,
+  "stale_skipped": 0,
+  "other_skipped": 420,
   "stocks": []
 }
