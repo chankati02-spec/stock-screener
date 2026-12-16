@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-16T09:36:38Z",
-  "generated_at_hk": "2026-12-16T17:36:38+08:00",
+  "generated_at_utc": "2026-12-16T09:57:11Z",
+  "generated_at_hk": "2026-12-16T17:57:11+08:00",
   "market_date": "2026-12-16",
   "market_mode": "eod",
   "mode": "MARKET_EOD",
@@ -43,12 +43,12 @@
       "price_date": "2026-12-14"
     },
     "VIX": {
-      "last_price": 24.24,
+      "last_price": 24.2,
       "previous_close": 24.61,
-      "change_1d_pct": -1.503,
-      "return_5d_pct": 11.04,
-      "return_1m_pct": 5.805,
-      "return_63d_pct": 56.995,
+      "change_1d_pct": -1.666,
+      "return_5d_pct": 10.857,
+      "return_1m_pct": 5.631,
+      "return_63d_pct": 56.736,
       "price_date": "2026-12-16"
     }
   },
@@ -166,8 +166,8 @@
       "above_200ma": false
     },
     "VIX": {
-      "level": 24.24,
-      "change_1d_pct": -1.503
+      "level": 24.2,
+      "change_1d_pct": -1.666
     }
   },
   "coverage": {
