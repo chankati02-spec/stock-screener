@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-16T22:16:56Z",
-  "generated_at_hk": "2026-12-17T06:16:56+08:00",
+  "generated_at_utc": "2026-12-16T22:25:47Z",
+  "generated_at_hk": "2026-12-17T06:25:47+08:00",
   "market_date": "2026-12-16",
   "market_mode": "intraday",
   "mode": "MARKET_INTRADAY",
@@ -60,12 +60,12 @@
   "breadth": {
     "valid_tickers": 400,
     "positive_day_pct": 56.25,
-    "above_vwap_pct": 65.25,
+    "above_vwap_pct": 64.5,
     "ema9_above_ema20_pct": 46.0,
     "breakout_count": 82,
     "opening_range_breakout_count": 167,
     "near_breakout_count": 33,
-    "high_rvol_count": 21
+    "high_rvol_count": 33
   },
   "sector_performance": {
     "top_3": [
