@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-21T22:11:34Z",
-  "generated_at_hk": "2026-12-22T06:11:34+08:00",
+  "generated_at_utc": "2026-12-21T22:16:46Z",
+  "generated_at_hk": "2026-12-22T06:16:46+08:00",
   "market_date": "2026-12-21",
   "market_mode": "intraday",
   "mode": "MARKET_INTRADAY",
@@ -16,9 +16,9 @@
   },
   "benchmarks": {
     "SPY": {
-      "last_price": 731.54,
+      "last_price": 731.55,
       "previous_close": 727.39,
-      "change_1d_pct": 0.571,
+      "change_1d_pct": 0.572,
       "return_5d_pct": 3.133,
       "return_1m_pct": -0.385,
       "return_63d_pct": -5.961,
@@ -59,12 +59,12 @@
   "breadth": {
     "valid_tickers": 398,
     "positive_day_pct": 60.55,
-    "above_vwap_pct": 57.79,
+    "above_vwap_pct": 58.29,
     "ema9_above_ema20_pct": 55.28,
     "breakout_count": 111,
-    "opening_range_breakout_count": 115,
+    "opening_range_breakout_count": 116,
     "near_breakout_count": 60,
-    "high_rvol_count": 15
+    "high_rvol_count": 13
   },
   "sector_performance": {
     "top_3": [
