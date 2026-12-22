@@ -1,100 +1,87 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-22T21:52:00Z",
-  "generated_at_hk": "2026-12-23T05:52:00+08:00",
+  "generated_at_utc": "2026-12-22T22:42:24Z",
+  "generated_at_hk": "2026-12-23T06:42:24+08:00",
   "market_date": "2026-12-22",
-  "market_mode": "intraday",
-  "mode": "MARKET_INTRADAY",
+  "market_mode": "eod",
+  "mode": "MARKET_EOD",
   "market_regime": {
-    "state": "Risk-on",
-    "confidence": 90,
+    "state": "Neutral",
+    "confidence": 60,
     "reasons": [
-      "QQQ above 20/50MA",
-      "SOX above 20/50MA",
-      "VIX below 20",
-      "majority above VWAP"
+      "VIX below 20"
     ]
   },
   "benchmarks": {
     "SPY": {
-      "last_price": 728.68,
+      "last_price": 728.7,
       "previous_close": 731.48,
-      "change_1d_pct": -0.383,
-      "return_5d_pct": 4.882,
-      "return_1m_pct": 2.181,
-      "return_63d_pct": -5.418,
-      "price_date": "2026-12-21",
-      "data_timestamp": "2026-12-22 15:55:00-05:00"
+      "change_1d_pct": -0.38,
+      "return_5d_pct": 5.828,
+      "return_1m_pct": 5.638,
+      "return_63d_pct": -5.094,
+      "price_date": "2026-12-22"
     },
     "QQQ": {
-      "last_price": 669.175,
+      "last_price": 669.19,
       "previous_close": 677.99,
-      "change_1d_pct": -1.3,
-      "return_5d_pct": 7.311,
-      "return_1m_pct": 5.108,
-      "return_63d_pct": -9.294,
-      "price_date": "2026-12-21",
-      "data_timestamp": "2026-12-22 15:55:00-05:00"
+      "change_1d_pct": -1.298,
+      "return_5d_pct": 6.809,
+      "return_1m_pct": 9.983,
+      "return_63d_pct": -9.717,
+      "price_date": "2026-12-22"
     },
     "^SOX": {
-      "last_price": 9663.5693,
+      "last_price": 9662.6348,
       "previous_close": 10125.6201,
-      "change_1d_pct": -4.563,
-      "return_5d_pct": 13.949,
-      "return_1m_pct": 7.494,
-      "return_63d_pct": -20.207,
-      "price_date": "2026-12-21",
-      "data_timestamp": "2026-12-22 15:55:00-05:00"
+      "change_1d_pct": -4.572,
+      "return_5d_pct": 9.303,
+      "return_1m_pct": 14.914,
+      "return_63d_pct": -22.91,
+      "price_date": "2026-12-22"
     },
     "VIX": {
-      "last_price": 17.36,
+      "last_price": 17.35,
       "previous_close": 17.0,
-      "change_1d_pct": 2.118,
-      "return_5d_pct": -30.922,
-      "return_1m_pct": -52.633,
-      "return_63d_pct": 11.989,
-      "price_date": "2026-12-21",
-      "data_timestamp": "2026-12-22 16:10:00-05:00"
+      "change_1d_pct": 2.059,
+      "return_5d_pct": -31.693,
+      "return_1m_pct": -34.823,
+      "return_63d_pct": 10.721,
+      "price_date": "2026-12-22"
     }
   },
   "breadth": {
-    "valid_tickers": 397,
-    "positive_day_pct": 54.16,
-    "above_vwap_pct": 60.71,
-    "ema9_above_ema20_pct": 62.47,
-    "breakout_count": 110,
-    "opening_range_breakout_count": 97,
-    "near_breakout_count": 39,
-    "high_rvol_count": 8
+    "positive_day_pct": null,
+    "above_vwap_pct": null
   },
   "sector_performance": {
     "top_3": [
       {
         "sector": "Energy",
         "ticker": "XLE",
-        "change_1d_pct": 1.47
+        "change_1d_pct": 1.486
       },
       {
         "sector": "Communication Services",
         "ticker": "XLC",
-        "change_1d_pct": 0.894
+        "change_1d_pct": 0.868
       },
       {
         "sector": "Consumer Staples",
         "ticker": "XLP",
-        "change_1d_pct": 0.768
+        "change_1d_pct": 0.802
       }
     ],
     "bottom_3": [
       {
         "sector": "Technology",
         "ticker": "XLK",
-        "change_1d_pct": -2.254
+        "change_1d_pct": -2.284
       },
       {
         "sector": "Industrials",
         "ticker": "XLI",
-        "change_1d_pct": -0.192
+        "change_1d_pct": -0.186
       },
       {
         "sector": "Materials",
@@ -106,17 +93,17 @@
       {
         "sector": "Energy",
         "ticker": "XLE",
-        "change_1d_pct": 1.47
+        "change_1d_pct": 1.486
       },
       {
         "sector": "Communication Services",
         "ticker": "XLC",
-        "change_1d_pct": 0.894
+        "change_1d_pct": 0.868
       },
       {
         "sector": "Consumer Staples",
         "ticker": "XLP",
-        "change_1d_pct": 0.768
+        "change_1d_pct": 0.802
       },
       {
         "sector": "Real Estate",
@@ -126,22 +113,22 @@
       {
         "sector": "Utilities",
         "ticker": "XLU",
-        "change_1d_pct": 0.607
+        "change_1d_pct": 0.584
       },
       {
         "sector": "Financials",
         "ticker": "XLF",
-        "change_1d_pct": 0.51
+        "change_1d_pct": 0.546
       },
       {
         "sector": "Consumer Discretionary",
         "ticker": "XLY",
-        "change_1d_pct": 0.451
+        "change_1d_pct": 0.459
       },
       {
         "sector": "Health Care",
         "ticker": "XLV",
-        "change_1d_pct": 0.281
+        "change_1d_pct": 0.27
       },
       {
         "sector": "Materials",
@@ -151,12 +138,12 @@
       {
         "sector": "Industrials",
         "ticker": "XLI",
-        "change_1d_pct": -0.192
+        "change_1d_pct": -0.186
       },
       {
         "sector": "Technology",
         "ticker": "XLK",
-        "change_1d_pct": -2.254
+        "change_1d_pct": -2.284
       }
     ]
   },
@@ -168,22 +155,22 @@
     },
     "QQQ": {
       "above_20ma": true,
-      "above_50ma": true,
+      "above_50ma": false,
       "above_200ma": false
     },
     "^SOX": {
       "above_20ma": true,
-      "above_50ma": true,
+      "above_50ma": false,
       "above_200ma": false
     },
     "VIX": {
-      "level": 17.36,
-      "change_1d_pct": 2.118
+      "level": 17.35,
+      "change_1d_pct": 2.059
     }
   },
   "coverage": {
     "configured_universe": 420,
     "daily_available": 420,
-    "intraday_available": 420
+    "intraday_available": null
   }
 }
