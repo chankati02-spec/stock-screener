@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-22T21:14:26Z",
-  "generated_at_hk": "2026-12-23T05:14:26+08:00",
+  "generated_at_utc": "2026-12-22T21:52:00Z",
+  "generated_at_hk": "2026-12-23T05:52:00+08:00",
   "market_date": "2026-12-22",
   "market_mode": "intraday",
   "mode": "MARKET_INTRADAY",
@@ -47,25 +47,25 @@
       "data_timestamp": "2026-12-22 15:55:00-05:00"
     },
     "VIX": {
-      "last_price": 17.37,
+      "last_price": 17.36,
       "previous_close": 17.0,
-      "change_1d_pct": 2.176,
+      "change_1d_pct": 2.118,
       "return_5d_pct": -30.922,
       "return_1m_pct": -52.633,
       "return_63d_pct": 11.989,
       "price_date": "2026-12-21",
-      "data_timestamp": "2026-12-22 15:55:00-05:00"
+      "data_timestamp": "2026-12-22 16:10:00-05:00"
     }
   },
   "breadth": {
-    "valid_tickers": 398,
-    "positive_day_pct": 53.77,
-    "above_vwap_pct": 60.3,
-    "ema9_above_ema20_pct": 62.31,
+    "valid_tickers": 397,
+    "positive_day_pct": 54.16,
+    "above_vwap_pct": 60.71,
+    "ema9_above_ema20_pct": 62.47,
     "breakout_count": 110,
-    "opening_range_breakout_count": 95,
-    "near_breakout_count": 40,
-    "high_rvol_count": 7
+    "opening_range_breakout_count": 97,
+    "near_breakout_count": 39,
+    "high_rvol_count": 8
   },
   "sector_performance": {
     "top_3": [
@@ -177,8 +177,8 @@
       "above_200ma": false
     },
     "VIX": {
-      "level": 17.37,
-      "change_1d_pct": 2.176
+      "level": 17.36,
+      "change_1d_pct": 2.118
     }
   },
   "coverage": {
