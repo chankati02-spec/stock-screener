@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-23T20:14:44Z",
-  "generated_at_hk": "2026-12-24T04:14:44+08:00",
+  "generated_at_utc": "2026-12-23T20:43:23Z",
+  "generated_at_hk": "2026-12-24T04:43:23+08:00",
   "mode": "INTRADAY",
   "mode_name": "盤中 EP / BO 模式",
   "market_date": "2026-12-23",
@@ -18,18 +18,18 @@
       "prev_close": 5.82,
       "prev_high": 6.58,
       "opening_range_high": 6.95,
-      "day_change": 19.78,
-      "raw_rvol": 12.65,
-      "adjusted_rvol": 14.31,
-      "turnover_m": 982.37,
+      "day_change": 19.67,
+      "raw_rvol": 7.99,
+      "adjusted_rvol": 8.34,
+      "turnover_m": 619.7,
       "adr_20": 7.41,
-      "vwap": 6.74,
-      "ema9": 6.93,
-      "ema20": 6.91,
+      "vwap": 6.79,
+      "ema9": 6.96,
+      "ema20": 6.93,
       "above_vwap": true,
       "ema9_above_ema20": true,
       "score": 100,
-      "data_time": "2026-12-23 15:10:00-05:00"
+      "data_time": "2026-12-23 15:40:00-05:00"
     }
   ]
 }
