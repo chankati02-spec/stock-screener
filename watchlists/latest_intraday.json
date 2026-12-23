@@ -1,13 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T21:42:10Z",
-  "generated_at_hk": "2026-12-23T05:42:10+08:00",
+  "generated_at_utc": "2026-12-23T20:14:44Z",
+  "generated_at_hk": "2026-12-24T04:14:44+08:00",
   "mode": "INTRADAY",
   "mode_name": "盤中 EP / BO 模式",
-  "market_date": "2026-12-22",
-  "selected_count": 0,
-  "published_count": 0,
+  "market_date": "2026-12-23",
+  "selected_count": 1,
+  "published_count": 1,
   "stale_skipped": 0,
-  "other_skipped": 420,
-  "stocks": []
+  "other_skipped": 419,
+  "stocks": [
+    {
+      "ticker": "UUUU",
+      "mode": "INTRADAY",
+      "setup_type": "Intraday EP Rocket",
+      "price": 6.97,
+      "prev_close": 5.82,
+      "prev_high": 6.58,
+      "opening_range_high": 6.95,
+      "day_change": 19.78,
+      "raw_rvol": 12.65,
+      "adjusted_rvol": 14.31,
+      "turnover_m": 982.37,
+      "adr_20": 7.41,
+      "vwap": 6.74,
+      "ema9": 6.93,
+      "ema20": 6.91,
+      "above_vwap": true,
+      "ema9_above_ema20": true,
+      "score": 100,
+      "data_time": "2026-12-23 15:10:00-05:00"
+    }
+  ]
 }
