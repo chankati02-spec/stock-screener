@@ -1,35 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-24T20:17:49Z",
-  "generated_at_hk": "2026-12-25T04:17:49+08:00",
+  "generated_at_utc": "2026-12-24T20:40:19Z",
+  "generated_at_hk": "2026-12-25T04:40:19+08:00",
   "mode": "INTRADAY",
   "mode_name": "盤中 EP / BO 模式",
   "market_date": "2026-12-24",
-  "selected_count": 1,
-  "published_count": 1,
+  "selected_count": 0,
+  "published_count": 0,
   "stale_skipped": 0,
-  "other_skipped": 419,
-  "stocks": [
-    {
-      "ticker": "BITO",
-      "mode": "INTRADAY",
-      "setup_type": "Intraday Breakout",
-      "price": 13.15,
-      "prev_close": 12.45,
-      "prev_high": 12.5,
-      "opening_range_high": 12.98,
-      "day_change": 5.62,
-      "raw_rvol": 2.97,
-      "adjusted_rvol": 3.33,
-      "turnover_m": 491.52,
-      "adr_20": 3.78,
-      "vwap": 13.1,
-      "ema9": 13.15,
-      "ema20": 13.13,
-      "above_vwap": true,
-      "ema9_above_ema20": true,
-      "score": 88.05,
-      "data_time": "2026-12-24 12:45:00-05:00"
-    }
-  ]
+  "other_skipped": 420,
+  "stocks": []
 }
