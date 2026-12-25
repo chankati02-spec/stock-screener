@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-25T00:19:43Z",
-  "generated_at_hk": "2026-12-25T08:19:43+08:00",
+  "generated_at_utc": "2026-12-25T02:44:33Z",
+  "generated_at_hk": "2026-12-25T10:44:33+08:00",
   "mode": "EOD",
   "mode_name": "盤後 Setup 模式",
   "market_date": "2026-12-24",
@@ -71,7 +71,7 @@
       "momentum_score": 74.0,
       "consolidation_score": 23.0,
       "adr_20": 5.42,
-      "avg_dollar_volume_m": 138.82,
+      "avg_dollar_volume_m": 138.83,
       "ret_1m": 10.09,
       "ret_3m": 60.93,
       "ret_6m": -0.99,
