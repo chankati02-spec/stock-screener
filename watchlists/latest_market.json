@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-29T21:27:38Z",
-  "generated_at_hk": "2026-12-30T05:27:38+08:00",
+  "generated_at_utc": "2026-12-29T21:38:29Z",
+  "generated_at_hk": "2026-12-30T05:38:29+08:00",
   "market_date": "2026-12-29",
   "market_mode": "intraday",
   "mode": "MARKET_INTRADAY",
@@ -48,9 +48,9 @@
       "data_timestamp": "2026-12-29 15:55:00-05:00"
     },
     "VIX": {
-      "last_price": 15.52,
+      "last_price": 15.55,
       "previous_close": 15.43,
-      "change_1d_pct": 0.583,
+      "change_1d_pct": 0.778,
       "return_5d_pct": -11.271,
       "return_1m_pct": -42.425,
       "return_63d_pct": -3.803,
@@ -178,8 +178,8 @@
       "above_200ma": false
     },
     "VIX": {
-      "level": 15.52,
-      "change_1d_pct": 0.583
+      "level": 15.55,
+      "change_1d_pct": 0.778
     }
   },
   "coverage": {
